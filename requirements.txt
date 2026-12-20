@@ -1,0 +1,4 @@
+# core checker has no dependencies
+# only needed for the web app and tests:
+streamlit
+pytest
